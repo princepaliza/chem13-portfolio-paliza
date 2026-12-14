@@ -1,1 +1,10 @@
+Course Software Citation:
+Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 — Organic Chemistry (Lecture), Bicol University.
 
+AI Tool Used: Google Gemini
+
+Purpose:
+Google Gemini was used in the ff. ways:
+- As a secondary support capacity to recheck my calculated factorial effects, regression equations, and the Case 4 Arrhenius activation energy calculations;
+- Generate an initial rough layout draft that I subsequently completely reworked and finalized;
+- And to assist in learning of necessary scientific concepts relevant to the DOE Workbench outputs.
